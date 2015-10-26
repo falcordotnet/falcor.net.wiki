@@ -1,3 +1,8 @@
+### Falcor Deep Dive: [JSON Graph: Reactive REST at Netflix by Jafar Husain](https://www.youtube.com/watch?v=hOE6nVVr14c)
+This talk by [Jafar Husain](https://twitter.com/jhusain) does a great job of explaining the full motivation for Falcor, along with detailed examples. _Note:_ this talk was given before the public developer preview, and there have been a few very minor API changes, but all the concepts still apply.
+
+[![JSON Graph: Reactive REST at Netflix](http://i.ytimg.com/vi/1UTtprWj0rI/mqdefault.jpg)](https://www.youtube.com/watch?v=hOE6nVVr14c)
+ 
 ### [Official Falcor Website](http://netflix.github.io/falcor/)
 
 * Introduction
@@ -20,4 +25,3 @@
   7. [http://netflix.github.io/falcor/video-tutorials/path-optimization.html](http://netflix.github.io/falcor/video-tutorials/path-optimization.html)
   8. [Batching Requests](http://netflix.github.io/falcor/video-tutorials/batching-requests.html)
 * **[JavaScript API Reference](http://netflix.github.io/falcor/doc/DataSource.html)**
-
