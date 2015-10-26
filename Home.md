@@ -17,3 +17,7 @@ Examples (contributions welcome)
   * [TODO] RavenDB
   * [TODO] MongoDB
 
+* Use Cases
+ * Paging
+ * SignalR/WebSockets
+ * Caching
