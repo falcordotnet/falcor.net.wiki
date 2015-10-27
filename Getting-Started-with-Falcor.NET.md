@@ -23,7 +23,7 @@ To get started with Falcor.NET, follow these steps:
        }
    }
    ```
-   **_Note_**: For a more realistic example router, see the [example Netflix router](https://github.com/falcordotnet/falcor.net/blob/master/examples/Falcor.Examples.Netflix/NetflixRouter.cs)which  is part of Falcor.Examples.Netflix.Web project that you can run yourself to see the router in action.
+   **_Note_**: For a more realistic example router, see the [example Netflix router](https://github.com/falcordotnet/falcor.net/blob/master/examples/Falcor.Examples.Netflix/NetflixRouter.cs) which  is part of Falcor.Examples.Netflix.Web project that you can run yourself to see the router in action.
 
 3. In your OWIN startup class, configure your Falcor.NET router endpoint:
 
