@@ -12,7 +12,8 @@ To get started with Falcor.NET, follow these steps:
    {
        public HelloWorldRouter()
        {
-           // Route to match a JSON path, in this case the 'message' member of the root JSON node of the virtual JSON Graph
+           // Route to match a JSON path, in this case the 'message' member 
+           // of the root JSON node of the virtual JSON Graph
            Get["message"] = async _ =>
            {
                var result = await Task.FromResult(Path("hello"message").Atom("Hello World"));
