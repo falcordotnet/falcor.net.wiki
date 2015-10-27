@@ -25,3 +25,11 @@ This talk by [Jafar Husain](https://twitter.com/jhusain) does a great job of exp
   7. [http://netflix.github.io/falcor/video-tutorials/path-optimization.html](http://netflix.github.io/falcor/video-tutorials/path-optimization.html)
   8. [Batching Requests](http://netflix.github.io/falcor/video-tutorials/batching-requests.html)
 * **[JavaScript API Reference](http://netflix.github.io/falcor/doc/DataSource.html)**
+
+# Falcor.NET
+
+### Introducing Falcor.NET: [Reinventing Web APIs with Falcor.NET](http://www.slideshare.net/craigsmitham/falcornet)
+
+[![Reinventing Web APIs with Falcor.NET](http://image.slidesharecdn.com/falcor-151027172130-lva1-app6891/95/reinventing-web-apis-with-falcornet-1-638.jpg)](http://www.slideshare.net/craigsmitham/falcornet)
+
+[![When to use Falcor or Falcor.NET](http://image.slidesharecdn.com/falcor-151027172130-lva1-app6891/95/reinventing-web-apis-with-falcornet-38-638.jpg?cb=1445966661)](http://www.slideshare.net/craigsmitham/falcornet)
